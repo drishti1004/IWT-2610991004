@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selectors</title>
+<style>
+*{box-sizing:border-box}body{font-family:"Trebuchet MS";color:#333}
+h1{color:#c2185b}.card{border:1px solid #999;padding:10px}#name{font-size:24px}
+input[type="text"]{border:2px solid blue}p.note{color:green}div p{font-style:italic}
+p{color:red}.card p{color:#512da8}#name{color:orange!important}</style>
+</head>
+<body>
+
+<h1>Student Profile</h1>
+<div class="card"><p id="name">Name: Drishti Garg</p><p class="note">Class note (class selector)</p>
+<p>Inherits font from body; colour decided by specificity (.card p beats p).</p>
+<input type="text" value="attribute selector"></div>
+</body>
+</html>
